@@ -158,6 +158,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | ------- |
 | [0020-valid-parentheses](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
 ## Monotonic Stack
 |  |
@@ -284,4 +285,8 @@ My LeetCode DSA practice and problem-solving journey in C++.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0005-longest-palindromic-substring) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
