@@ -37,6 +37,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0283-move-zeroes](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0704-binary-search) |
@@ -118,6 +119,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0383-ransom-note](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0525-contiguous-array) |
 ## Sorting
 |  |
@@ -160,10 +162,12 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0042-trapping-rain-water](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 ## Matrix
 |  |
 | ------- |
