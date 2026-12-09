@@ -41,6 +41,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0525-contiguous-array](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
@@ -163,11 +164,13 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0155-min-stack](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0739-daily-temperatures) |
 ## Matrix
 |  |
 | ------- |
