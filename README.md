@@ -162,6 +162,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0020-valid-parentheses](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0739-daily-temperatures) |
@@ -218,6 +219,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0387-first-unique-character-in-a-string) |
 ## Trie
 |  |
@@ -296,4 +298,5 @@ My LeetCode DSA practice and problem-solving journey in C++.
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
