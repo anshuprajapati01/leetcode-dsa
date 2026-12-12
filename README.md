@@ -223,6 +223,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0225-implement-stack-using-queues](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0933-number-of-recent-calls) |
 ## Trie
 |  |
 | ------- |
@@ -302,4 +303,9 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0155-min-stack](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
