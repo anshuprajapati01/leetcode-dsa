@@ -1,45 +1,38 @@
-
 class Solution {
 public:
     vector<int> spiralOrder(vector<vector<int>>& matrix) {
+        int n = matrix.size();
+        int m = matrix[0].size();
+        int srow = 0, scol = 0;
+        int erow = n - 1, ecol = m - 1;
+        ;
         vector<int> ans;
-
-        int m = matrix.size();
-        int n = matrix[0].size();
-
-        int top = 0, bottom = m - 1;
-        int left = 0, right = n - 1;
-
-        while (top <= bottom && left <= right) {
-            // 1. Traverse left to right
-            for (int j = left; j <= right; j++) {
-                ans.push_back(matrix[top][j]);
+        while (srow <= erow && scol <= ecol) {
+            // top
+            for (int j = scol; j <= ecol; j++) {
+                ans.push_back(matrix[srow][j]);
             }
-            top++;
-
-            // 2. Traverse top to bottom
-            for (int i = top; i <= bottom; i++) {
-                ans.push_back(matrix[i][right]);
+            // right
+            for (int i = srow + 1; i <= erow; i++) {
+                ans.push_back(matrix[i][ecol]);
             }
-            right--;
-
-            // 3. Traverse right to left
-            if (top <= bottom) {
-                for (int j = right; j >= left; j--) {
-                    ans.push_back(matrix[bottom][j]);
+            // bottom
+            for (int j = ecol - 1; j >= scol; j--) {
+                if (srow == erow) {
+                    break;
                 }
-                bottom--;
+                ans.push_back(matrix[erow][j]);
             }
-
-            // 4. Traverse bottom to top
-            if (left <= right) {
-                for (int i = bottom; i >= top; i--) {
-                    ans.push_back(matrix[i][left]);
+            // left
+            for (int i = erow - 1; i >= srow + 1; i--) {
+                if (scol == ecol) {
+                    break;
                 }
-                left++;
+                ans.push_back(matrix[i][scol]);
             }
+            srow++, scol++;
+            erow--, ecol--;
         }
-
         return ans;
     }
 };
