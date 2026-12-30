@@ -104,6 +104,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0383-ransom-note](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0451-sort-characters-by-frequency) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -170,6 +171,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0234-palindrome-linked-list](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0739-daily-temperatures) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
