@@ -41,6 +41,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0977-squares-of-a-sorted-array) |
@@ -170,6 +171,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 | [0232-implement-queue-using-stacks](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -189,6 +191,7 @@ My LeetCode DSA practice and problem-solving journey in C++.
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/anshuprajapati01/leetcode-dsa/tree/master/0682-baseball-game) |
 ## Linked List
 |  |
 | ------- |
